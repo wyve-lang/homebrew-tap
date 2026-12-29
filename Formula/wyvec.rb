@@ -40,7 +40,7 @@ class Wyvec < Formula
   test do
     assert_match version.to_s, shell_output("#{bin}/wyvec --version")
     (testpath/"hello.wyv").write <<~WYV
-      int main(void) { WYVLog(@"hello"); return 0; }
+      int main(void) { Log(@"hello"); return 0; }
     WYV
     assert_match "define", shell_output("#{bin}/wyvec build hello.wyv")
   end
