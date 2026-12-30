@@ -1,7 +1,7 @@
 class Wyvec < Formula
   desc "Compiler for Wyve, a small language with performance contracts that are proven"
   homepage "https://github.com/wyve-lang/wyve"
-  version "0.5.0"
+  version "0.5.1"
   license "Apache-2.0" => { with: "LLVM-exception" }
 
   on_macos do
@@ -9,19 +9,19 @@ class Wyvec < Formula
     depends_on macos: :sequoia
 
     on_arm do
-      url "https://github.com/wyve-lang/wyve/releases/download/v0.5.0/wyvec-macos-arm64.tar.xz"
-      sha256 "f8b58a1829afa9a93141552c5faab21cf978c78b1b157814f2c79b5d510c583a"
+      url "https://github.com/wyve-lang/wyve/releases/download/v0.5.1/wyvec-macos-arm64.tar.xz"
+      sha256 "fd969125761b3696f528585982563aeeb59b1944132a6d310eb5fb17d9216eda"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/wyve-lang/wyve/releases/download/v0.5.0/wyvec-linux-arm64.tar.xz"
-      sha256 "8ae258b5abb02c5bdfc391d19400fb1a5ba0a279b437327d175b03f37eaf4be3"
+      url "https://github.com/wyve-lang/wyve/releases/download/v0.5.1/wyvec-linux-arm64.tar.xz"
+      sha256 "2afc9e83bd7d3431e858b4712de2f1624093777e36a40187400e4cc1bfc7bf3b"
     end
     on_intel do
-      url "https://github.com/wyve-lang/wyve/releases/download/v0.5.0/wyvec-linux-x86_64.tar.xz"
-      sha256 "36db2dfbfb32c80a3da2418e913f97062db129b5e01c85f18bf13c421d2a867f"
+      url "https://github.com/wyve-lang/wyve/releases/download/v0.5.1/wyvec-linux-x86_64.tar.xz"
+      sha256 "2feb6c4b891f3a9e4515a90bfbe16cad2fb08c617b204a1c12bd36aeea3f3806"
     end
   end
 
