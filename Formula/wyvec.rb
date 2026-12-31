@@ -1,5 +1,5 @@
 class Wyvec < Formula
-  desc "Compiler for Wyve, a small language with performance contracts that are proven"
+  desc "Compiler for Wyve, a small language with Objective-C's syntax and no runtime"
   homepage "https://github.com/wyve-lang/wyve"
   version "0.5.1"
   license "Apache-2.0" => { with: "LLVM-exception" }

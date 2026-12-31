@@ -1,6 +1,6 @@
 # Homebrew tap for Wyve
 
-[Wyve](https://github.com/wyve-lang/wyve) is a small language with performance contracts that are proven.
+[Wyve](https://github.com/wyve-lang/wyve) is a small language with Objective-C's syntax and no runtime.
 
 ```console
 $ brew install wyve-lang/tap/wyvec
